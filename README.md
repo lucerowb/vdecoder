@@ -12,7 +12,19 @@ It inspects **file header magic bytes** rather than relying on file extensions, 
 - **GUI & CLI:** Includes a dark-themed Tkinter desktop GUI and a recursive CLI with `--inspect` dry-run mode.
 - **Zero required third-party dependencies:** Uses only the Python standard library (`pycryptodome` is optional for legacy OpenSSL `Salted__` payloads).
 
-## Requirements
+## Download & Run (Prebuilt Releases)
+
+No Python installation is required if you download a prebuilt binary from the [Latest Releases](https://github.com/lucerowb/vdecoder/releases/latest) page (e.g., [v0.1.0](https://github.com/lucerowb/vdecoder/releases/tag/v0.1.0)):
+
+| Platform | Archive | How to Run |
+| --- | --- | --- |
+| **macOS** | `vdecoder-macos.zip` | Unzip, then run `./vdecoder` in Terminal (or double-click). If macOS blocks an unsigned binary, run `xattr -d com.apple.quarantine vdecoder` and `chmod +x vdecoder`. |
+| **Windows** | `vdecoder-windows-x86_64.zip` | Extract the `.zip` and double-click `vdecoder.exe` for the GUI, or run `vdecoder.exe <folder> -o <output>` in PowerShell/CMD. |
+| **Linux** | `vdecoder-linux-x86_64.tar.gz` | Extract with `tar -xzf vdecoder-linux-x86_64.tar.gz`, make executable (`chmod +x vdecoder`), and run `./vdecoder`. |
+
+You can pass any CLI flag below directly to the downloaded binary (for example, `./vdecoder /path/to/vaultNotepadGallery -o /path/to/decoded_output`).
+
+## Requirements (Running from Source)
 
 - Python 3.9 or newer (with `tkinter` for the GUI, included in standard Python installers on macOS/Windows).
 - Optional: `pip install pycryptodome` if you need OpenSSL `Salted__` AES decryption.
