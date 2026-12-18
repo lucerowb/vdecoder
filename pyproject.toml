@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vdecoder"
+version = "0.1.0"
+description = "Cross-platform GUI and CLI tool to recover media files from container-wrapped backups, even when extensions were renamed."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["media-recovery", "container-recovery", "header-parser", "vdata", "tkinter"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+dependencies = []
+
+[project.optional-dependencies]
+crypto = ["pycryptodome>=3.19.0"]
+
+[project.scripts]
+vdecoder = "vdecoder.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["vdecoder*"]
